@@ -59,16 +59,16 @@
 <!-- REPOS-LIST:START -->
 | 📦 Project / Buku | 📝 Fokus / Deskripsi | ⚡ Bahasa Utama | ⭐ Stars | 🕒 Terakhir Push |
 | :--- | :--- | :---: | :---: | :---: |
-| **[`hans-cdm / reverse-tools`](https://github.com/hans-cdm/reverse-tools)** | *Belum ada deskripsi* | Batchfile | `—` | `16d ago` |
-| **[`hans-cdm / ukk-livecode-trainer`](https://github.com/hans-cdm/ukk-livecode-trainer)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `20d ago` |
+| **[`hans-cdm / reverse-tools`](https://github.com/hans-cdm/reverse-tools)** | *Belum ada deskripsi* | Batchfile | `—` | `17d ago` |
+| **[`hans-cdm / ukk-livecode-trainer`](https://github.com/hans-cdm/ukk-livecode-trainer)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `21d ago` |
 | **[`hans-cdm / hitori`](https://github.com/hans-cdm/hitori)** | New Base Bot WhatsApp | 🟨 JavaScript | `—` | `3mo ago` |
 | **[`hans-cdm / LAGI`](https://github.com/hans-cdm/LAGI)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `7mo ago` |
-| **[`hans-cdm / Server-Reset-Manager-for-seedloaf`](https://github.com/hans-cdm/Server-Reset-Manager-for-seedloaf)** | Repository for https://replit.com/@hpra0097/Server-Reset-Manager | 🟨 JavaScript | `—` | `7mo ago` |
-| **[`hans-cdm / botfor`](https://github.com/hans-cdm/botfor)** | *Belum ada deskripsi* | 🔷 TypeScript | `—` | `7mo ago` |
-| **[`hans-cdm / huh`](https://github.com/hans-cdm/huh)** | *Belum ada deskripsi* | 📜 Tcl | `—` | `7mo ago` |
-| **[`hans-cdm / Mine-Bot`](https://github.com/hans-cdm/Mine-Bot)** | Repository for https://replit.com/@HanungPeramono/Mine-Bot | — | `—` | `7mo ago` |
-| **[`hans-cdm / fot`](https://github.com/hans-cdm/fot)** | *Belum ada deskripsi* | — | `—` | `7mo ago` |
-| **[`hans-cdm / bot`](https://github.com/hans-cdm/bot)** | *Belum ada deskripsi* | — | `—` | `7mo ago` |
+| **[`hans-cdm / Server-Reset-Manager-for-seedloaf`](https://github.com/hans-cdm/Server-Reset-Manager-for-seedloaf)** | Repository for https://replit.com/@hpra0097/Server-Reset-Manager | 🟨 JavaScript | `—` | `8mo ago` |
+| **[`hans-cdm / botfor`](https://github.com/hans-cdm/botfor)** | *Belum ada deskripsi* | 🔷 TypeScript | `—` | `8mo ago` |
+| **[`hans-cdm / huh`](https://github.com/hans-cdm/huh)** | *Belum ada deskripsi* | 📜 Tcl | `—` | `8mo ago` |
+| **[`hans-cdm / Mine-Bot`](https://github.com/hans-cdm/Mine-Bot)** | Repository for https://replit.com/@HanungPeramono/Mine-Bot | — | `—` | `8mo ago` |
+| **[`hans-cdm / fot`](https://github.com/hans-cdm/fot)** | *Belum ada deskripsi* | — | `—` | `8mo ago` |
+| **[`hans-cdm / bot`](https://github.com/hans-cdm/bot)** | *Belum ada deskripsi* | — | `—` | `8mo ago` |
 | **[`hans-cdm / belajar-freelance`](https://github.com/hans-cdm/belajar-freelance)** | *Belum ada deskripsi* | — | `—` | `1y ago` |
 | **[`hans-cdm / tugas-pak-rahmat`](https://github.com/hans-cdm/tugas-pak-rahmat)** | *Belum ada deskripsi* | 🐘 PHP | `—` | `1y ago` |
 | **[`hans-cdm / tugas-pak-fajar`](https://github.com/hans-cdm/tugas-pak-fajar)** | *Belum ada deskripsi* | 🐘 PHP | `—` | `1y ago` |
