@@ -59,8 +59,8 @@
 <!-- REPOS-LIST:START -->
 | 📦 Project / Buku | 📝 Fokus / Deskripsi | ⚡ Bahasa Utama | ⭐ Stars | 🕒 Terakhir Push |
 | :--- | :--- | :---: | :---: | :---: |
-| **[`hans-cdm / reverse-tools`](https://github.com/hans-cdm/reverse-tools)** | *Belum ada deskripsi* | Batchfile | `—` | `22d ago` |
-| **[`hans-cdm / ukk-livecode-trainer`](https://github.com/hans-cdm/ukk-livecode-trainer)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `26d ago` |
+| **[`hans-cdm / reverse-tools`](https://github.com/hans-cdm/reverse-tools)** | *Belum ada deskripsi* | Batchfile | `—` | `23d ago` |
+| **[`hans-cdm / ukk-livecode-trainer`](https://github.com/hans-cdm/ukk-livecode-trainer)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `27d ago` |
 | **[`hans-cdm / hitori`](https://github.com/hans-cdm/hitori)** | New Base Bot WhatsApp | 🟨 JavaScript | `—` | `3mo ago` |
 | **[`hans-cdm / LAGI`](https://github.com/hans-cdm/LAGI)** | *Belum ada deskripsi* | 🟨 JavaScript | `—` | `8mo ago` |
 | **[`hans-cdm / Server-Reset-Manager-for-seedloaf`](https://github.com/hans-cdm/Server-Reset-Manager-for-seedloaf)** | Repository for https://replit.com/@hpra0097/Server-Reset-Manager | 🟨 JavaScript | `—` | `8mo ago` |
